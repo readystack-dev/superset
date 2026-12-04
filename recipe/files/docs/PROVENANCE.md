@@ -1,4 +1,4 @@
-# Provenance — Apache Superset (`6.1.0-CE-ubuntu24.04-r10`)
+# Provenance — Apache Superset (`6.1.0-CE-ubuntu24.04-r11`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -14,18 +14,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-python`; base image `ubuntu:24.04`
 - Compiled with `--network=none` from the vendored upstream release artifact, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1796191665` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796393182` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/superset:6.1.0-CE-ubuntu24.04-r10` — index digest `sha256:197dd641dde26dc014c6cf53bfdb17852e86380d398296842c267c81fc34c64d` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:6856642fec4e0f96083ef1c5ba518b3eaf3dd06a99f7a87dd6cc602a35c24b98` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/superset:6.1.0-CE-ubuntu24.04-r11` — index digest `sha256:f4baa9d5fa800be882039f8c1e330ae040b0df7e0267252133be6c6553dd680d` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:48bf4827bb4a214f8dff1b145865ef34dab687201df9aaf7c56d3ea3433d7582` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/superset:6.1.0-CE-ubuntu24.04-r10`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/superset:6.1.0-CE-ubuntu24.04-r11`
 
 ## Pinned inputs, and why
 
@@ -33,5 +33,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-superset-6.1.0-CE-ubuntu24.04-r10.trail.json`, published beside this archive and signed with the release key (`ReadyStack-superset-6.1.0-CE-ubuntu24.04-r10.trail.json.sigstore`), and readable at https://readystack.dev/products/superset/trail/6.1.0-CE-ubuntu24.04-r10.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-superset-6.1.0-CE-ubuntu24.04-r11.trail.json`, published beside this archive and signed with the release key (`ReadyStack-superset-6.1.0-CE-ubuntu24.04-r11.trail.json.sigstore`), and readable at https://readystack.dev/products/superset/trail/6.1.0-CE-ubuntu24.04-r11.
 

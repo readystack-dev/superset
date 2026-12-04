@@ -57,7 +57,7 @@
     }
   ],
   "build_method": "source-rebuild-python",
-  "chain_id": 1360,
+  "chain_id": 1472,
   "dep_bumps": [
     {
       "module": "pillow",
@@ -353,9 +353,9 @@
     "python_version": "3.12",
     "ref": "6.1.0",
     "repo": "https://github.com/apache/superset",
-    "source_date_epoch": 1796191665,
+    "source_date_epoch": 1796393182,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 6.1.0-CE-ubuntu24.04-r10 was cut (2026-12-02T06:07:45Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit c83fb2bb1dcf, dated 2026-05-01T13:02:35Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 6.1.0-CE-ubuntu24.04-r11 was cut (2026-12-04T14:06:22Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit c83fb2bb1dcf, dated 2026-05-01T13:02:35Z (source.commit_epoch).",
     "wheel_requires_overrides": [
       {
         "dist": "apache-superset",
